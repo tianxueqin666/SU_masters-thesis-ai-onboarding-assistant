@@ -6,6 +6,7 @@ Master's thesis (two-year), Department of Computer and Systems Sciences (DSV), S
 Programme: Strategic Information Systems Management. Supervisor: Jalal Nouri.
 
 📄 **[Read the thesis (PDF)](thesis/Designing-an-AI-Augmented-Onboarding-System.pdf)**
+
 **Experience the system https://nordlight-onboard-assistant.lovable.app**
 
 ---
